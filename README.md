@@ -7,7 +7,6 @@ EnderClient ist ein kostenloser, nicht-kommerzieller Launcher für Minecraft: Ja
 - Offizielle Spieldateien direkt von Mojang herunterladen (mit Prüfung der Dateien)
 - Anmeldung nur über den offiziellen Microsoft-Login
 - Mod-Verwaltung über Modrinth
-- Darkmode und Lightmode
 
 ## Datenschutz und Sicherheit
 
